@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" aria-hidden="true">
+  <path d="M0 12H520M680 12H1200" stroke="#2b5384" stroke-width="1.5" stroke-dasharray="10 6"/>
+  <g fill="none" stroke="#ffb000" stroke-width="2"><rect x="560" y="4" width="16" height="16"/><rect x="592" y="4" width="16" height="16"/><rect x="624" y="4" width="16" height="16"/></g>
+  <rect x="595" y="7" width="10" height="10" fill="#2dd4bf"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></rect>
+</svg>

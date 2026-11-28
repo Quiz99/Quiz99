@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Sáu bộ môn: Cấp thoát nước, Điện, HVAC, PCCC, Dự toán, Tiện ích">
+  <rect width="1200" height="420" rx="12" fill="#0a1830"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="12" fill="none" stroke="#2b5384" stroke-width="1.5"/>
+  <style>
+    .t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .h{font-size:22px;font-weight:700;fill:#ffb000}
+    .d{font-size:15px;fill:#cfe3ff}
+    .k{font-size:13px;fill:#2dd4bf}
+    .card{fill:#0f2347;stroke:#2b5384;stroke-width:1.2}
+  </style>
+  <g class="t">
+    <!-- hàng 1 -->
+    <rect class="card" x="30" y="30" width="360" height="170" rx="8"/>
+    <text class="h" x="52" y="68">Cấp thoát nước</text>
+    <text class="d" x="52" y="100">Ống cấp, thoát, thông hơi; phụ kiện</text>
+    <text class="d" x="52" y="122">tự chọn theo catalogue; dốc, cao độ,</text>
+    <text class="d" x="52" y="144">nối thăm theo TCVN 4474.</text>
+    <text class="k" x="52" y="182">MEPROUTE · MEPCTNTHOATSD</text>
+
+    <rect class="card" x="420" y="30" width="360" height="170" rx="8"/>
+    <text class="h" x="442" y="68">Điện</text>
+    <text class="d" x="442" y="100">Nối đèn, ổ cắm, thang cáp; dựng 3D</text>
+    <text class="d" x="442" y="122">không gian dây; mũi tên lộ và</text>
+    <text class="d" x="442" y="144">đổi kiểu nét dây.</text>
+    <text class="k" x="442" y="182">MEPNOIDEN · MEPTHANGCAP</text>
+
+    <rect class="card" x="810" y="30" width="360" height="170" rx="8"/>
+    <text class="h" x="832" y="68">HVAC</text>
+    <text class="d" x="832" y="100">Ống gió, co, tê, côn; ống gió mềm</text>
+    <text class="d" x="832" y="122">và miệng gió gắn thẳng vào</text>
+    <text class="d" x="832" y="144">block thiết bị.</text>
+    <text class="k" x="832" y="182">MEPUI → tab HVAC</text>
+    <!-- hàng 2 -->
+    <rect class="card" x="30" y="220" width="360" height="170" rx="8"/>
+    <text class="h" x="52" y="258">PCCC</text>
+    <text class="d" x="52" y="290">Đường ống chữa cháy và đầu phun,</text>
+    <text class="d" x="52" y="312">đặt ký hiệu và thống kê theo</text>
+    <text class="d" x="52" y="334">tuyến.</text>
+    <text class="k" x="52" y="372">MEPUI → tab PCCC</text>
+
+    <rect class="card" x="420" y="220" width="360" height="170" rx="8"/>
+    <text class="h" x="442" y="258">Dự toán</text>
+    <text class="d" x="442" y="290">Bóc khối lượng từ chính bản vẽ,</text>
+    <text class="d" x="442" y="312">xuất Excel; mã vật tư theo</text>
+    <text class="d" x="442" y="334">catalogue nhà sản xuất.</text>
+    <text class="k" x="442" y="372">Xuất Excel · Khối lượng</text>
+
+    <rect class="card" x="810" y="220" width="360" height="170" rx="8"/>
+    <text class="h" x="832" y="258">Tiện ích</text>
+    <text class="d" x="832" y="290">Gộp tuyến 3D, tránh va chạm,</text>
+    <text class="d" x="832" y="312">thay nhanh block, kiểm tra bản</text>
+    <text class="d" x="832" y="334">vẽ, cập nhật bản mới.</text>
+    <text class="k" x="832" y="372">MEPCOMBINE · MEPCAPNHAT</text>
+  </g>
+</svg>

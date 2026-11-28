@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Công nghệ: C# net48 và net8, Python, AutoCAD 2015 đến 2025, Excel">
+  <rect width="1200" height="200" rx="12" fill="#0a1830"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="198.5" rx="12" fill="none" stroke="#2b5384" stroke-width="1.5"/>
+  <style>.t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.b{fill:#0f2347;stroke:#2dd4bf;stroke-width:1.5}.l{font-size:18px;fill:#e6f1ff;font-weight:700}.s{font-size:13px;fill:#9cc2ff}</style>
+  <g class="t">
+    <path d="M60 100H1140" stroke="#2b5384" stroke-width="2" stroke-dasharray="4 6"/>
+    <rect class="b" x="40" y="60" width="200" height="80" rx="8"/><text class="l" x="140" y="96" text-anchor="middle">AutoCAD</text><text class="s" x="140" y="120" text-anchor="middle">2015 → 2025+</text>
+    <rect class="b" x="270" y="60" width="200" height="80" rx="8"/><text class="l" x="370" y="96" text-anchor="middle">C# plugin</text><text class="s" x="370" y="120" text-anchor="middle">net48 · net8</text>
+    <rect class="b" x="500" y="60" width="200" height="80" rx="8"/><text class="l" x="600" y="96" text-anchor="middle">Python core</text><text class="s" x="600" y="120" text-anchor="middle">tính tuyến · BOQ</text>
+    <rect class="b" x="730" y="60" width="200" height="80" rx="8"/><text class="l" x="830" y="96" text-anchor="middle">Catalogue</text><text class="s" x="830" y="120" text-anchor="middle">Tiền Phong · PPR…</text>
+    <rect class="b" x="960" y="60" width="200" height="80" rx="8"/><text class="l" x="1060" y="96" text-anchor="middle">Excel</text><text class="s" x="1060" y="120" text-anchor="middle">bảng khối lượng</text>
+    <circle r="5" fill="#ffb000"><animateMotion dur="6s" repeatCount="indefinite" path="M60 100H1140"/></circle>
+  </g>
+</svg>
