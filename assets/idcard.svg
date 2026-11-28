@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Thẻ sản phẩm QZ MEP: phiên bản 0.5.1, C# và Python, AutoCAD 2015 đến 2025, 1383 test pytest">
+  <defs>
+    <linearGradient id="cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f26"/><stop offset="1" stop-color="#1a0638"/></linearGradient>
+    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22f0ff"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe14d"/><stop offset="1" stop-color="#c98a00"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22f0ff"/><stop offset="1" stop-color="#d7ff37"/></linearGradient>
+  </defs>
+  <style>.t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.k{font-size:10px;fill:#7d8bb0;letter-spacing:2px}.v{font-size:13px;fill:#e6f1ff;font-weight:700}.n{font-size:20px;font-weight:700;fill:#d7ff37}.tag{font-size:10px;font-weight:700;letter-spacing:1.5px}</style>
+  <rect x="10" y="10" width="1180" height="280" rx="18" fill="url(#cb)" stroke="url(#ln)" stroke-width="2.5"/>
+  <g class="t">
+    <!-- logo -->
+    <polygon points="140,50 205,87 205,163 140,200 75,163 75,87" fill="#0b1224" stroke="#22f0ff" stroke-width="3"/>
+    <polygon points="140,66 191,95 191,155 140,184 89,155 89,95" fill="none" stroke="#ff2bd6" stroke-width="1.5" opacity="0.8"/>
+    <text x="140" y="140" text-anchor="middle" font-size="44" font-weight="700" fill="#22f0ff">QZ</text>
+    <rect x="98" y="222" width="84" height="22" rx="11" fill="#0b1224" stroke="#d7ff37"/><text x="140" y="237" text-anchor="middle" font-size="10" fill="#d7ff37" letter-spacing="2">● ONLINE</text>
+    <!-- tiêu đề -->
+    <text x="270" y="56" class="k">PRODUCT ID · QZMEP · RELEASE 2026-11-28</text>
+    <text x="270" y="98" font-size="38" font-weight="700" fill="#e6f1ff">QZ MEP</text>
+    <text x="270" y="120" font-size="12" fill="#9aa8c7">Plugin AutoCAD cho thiết kế cơ điện</text>
+    <rect x="270" y="134" width="112" height="22" rx="4" fill="#06202a" stroke="#22f0ff"/><text x="326" y="149" text-anchor="middle" class="tag" fill="#22f0ff">AUTOCAD PLUGIN</text>
+    <rect x="392" y="134" width="64" height="22" rx="4" fill="#2a0626" stroke="#ff2bd6"/><text x="424" y="149" text-anchor="middle" class="tag" fill="#ff2bd6">MEP</text>
+    <rect x="466" y="134" width="64" height="22" rx="4" fill="#1d2606" stroke="#d7ff37"/><text x="498" y="149" text-anchor="middle" class="tag" fill="#d7ff37">TCVN</text>
+    <!-- trường -->
+    <text x="270" y="186" class="k">VERSION</text><text x="270" y="204" class="v">0.5.1</text>
+    <text x="400" y="186" class="k">ENGINE</text><text x="400" y="204" class="v">C# + Python</text>
+    <text x="560" y="186" class="k">TARGET</text><text x="560" y="204" class="v">AutoCAD 2015 → 2025+</text>
+    <text x="270" y="232" class="k">CHANNEL</text><text x="270" y="250" class="v">Tự cập nhật (MEPCAPNHAT)</text>
+    <text x="560" y="232" class="k">EXPORT</text><text x="560" y="250" class="v">Excel · khối lượng</text>
+    <!-- chip + thống kê -->
+    <rect x="1070" y="40" width="64" height="48" rx="8" fill="url(#chip)"/>
+    <path d="M1070 64H1134M1094 40V88M1110 40V88" stroke="#7a5200" stroke-width="1.5"/>
+    <text x="800" y="56" class="k">TESTS</text>
+    <text x="800" y="92" class="n">1.383</text><text x="800" y="108" class="k">PYTEST</text>
+    <text x="900" y="92" class="n">390</text><text x="900" y="108" class="k">XUNIT</text>
+    <text x="980" y="92" class="n">3/3</text><text x="980" y="108" class="k">GOLDEN</text>
+    <text x="800" y="150" class="k">STATUS</text>
+    <rect x="800" y="160" width="280" height="8" rx="4" fill="#0b1224" stroke="#22304f"/><rect x="800" y="160" width="280" height="8" rx="4" fill="url(#bar)"/>
+    <text x="800" y="190" font-size="20" font-weight="700" fill="#22f0ff">v0.5.1 · ĐÃ PHÁT HÀNH</text>
+    <!-- mã vạch trang trí -->
+    <g fill="#e6f1ff" opacity="0.85"><rect x="800" y="214" width="3" height="48"/><rect x="807" y="214" width="1.5" height="48"/><rect x="812" y="214" width="4" height="48"/><rect x="820" y="214" width="2" height="48"/><rect x="826" y="214" width="3" height="48"/><rect x="833" y="214" width="1.5" height="48"/><rect x="838" y="214" width="5" height="48"/><rect x="847" y="214" width="2" height="48"/><rect x="853" y="214" width="3" height="48"/><rect x="860" y="214" width="1.5" height="48"/><rect x="865" y="214" width="4" height="48"/><rect x="873" y="214" width="2" height="48"/><rect x="879" y="214" width="3" height="48"/><rect x="886" y="214" width="5" height="48"/><rect x="895" y="214" width="1.5" height="48"/><rect x="900" y="214" width="3" height="48"/><rect x="907" y="214" width="2" height="48"/><rect x="913" y="214" width="4" height="48"/><rect x="921" y="214" width="1.5" height="48"/><rect x="926" y="214" width="3" height="48"/><rect x="933" y="214" width="5" height="48"/><rect x="942" y="214" width="2" height="48"/><rect x="948" y="214" width="3" height="48"/><rect x="955" y="214" width="1.5" height="48"/><rect x="960" y="214" width="4" height="48"/></g>
+    <text x="1000" y="262" class="k">QZMEP · 0.5.1 · 2026</text>
+  </g>
+</svg>

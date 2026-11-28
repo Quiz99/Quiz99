@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Sáu bộ môn: Cấp thoát nước, Điện, HVAC, PCCC, Dự toán, Tiện ích">
-  <rect width="1200" height="420" rx="12" fill="#0a1830"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="12" fill="none" stroke="#2b5384" stroke-width="1.5"/>
+  <rect width="1200" height="420" rx="12" fill="#05091a"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="12" fill="none" stroke="#22f0ff" stroke-width="1.5"/>
   <style>
     .t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-    .h{font-size:22px;font-weight:700;fill:#ffb000}
-    .d{font-size:15px;fill:#cfe3ff}
-    .k{font-size:13px;fill:#2dd4bf}
-    .card{fill:#0f2347;stroke:#2b5384;stroke-width:1.2}
+    .h{font-size:22px;font-weight:700;fill:#ff2bd6}
+    .d{font-size:15px;fill:#d6def5}
+    .k{font-size:13px;fill:#d7ff37}
+    .card{fill:#0a1030;stroke:#22f0ff;stroke-width:1.2}
   </style>
   <g class="t">
     <!-- hàng 1 -->

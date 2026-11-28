@@ -6,6 +6,12 @@
 
 </div>
 
+## `> whoami`
+
+<div align="center">
+<img width="100%" src="assets/idcard.svg" alt="Thẻ sản phẩm QZ MEP — phiên bản 0.5.1, C# và Python, AutoCAD 2015 đến 2025+" />
+</div>
+
 ## `> about`
 
 **QZ MEP** là plugin AutoCAD giúp vẽ tuyến ống, đi dây và bóc khối lượng cơ điện (MEP) ngay trên bản vẽ — phụ kiện chọn theo catalogue nhà sản xuất, tính toán theo TCVN.
@@ -30,10 +36,10 @@
 <img width="100%" src="assets/terminal.svg" alt="Ví dụ dùng lệnh MEPUI và MEPROUTE trong AutoCAD" />
 </div>
 
-## `> stack`
+## `> architecture`
 
 <div align="center">
-<img width="100%" src="assets/stack.svg" alt="AutoCAD, C# plugin, Python core, Catalogue, Excel" />
+<img width="100%" src="assets/stack.svg" alt="Sơ đồ mạch: AutoCAD, C# plugin, catalogue vào lõi Python; ra bản vẽ, Excel, cập nhật" />
 </div>
 
 <img width="100%" src="assets/divider.svg" alt="" />

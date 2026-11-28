@@ -1,14 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Công nghệ: C# net48 và net8, Python, AutoCAD 2015 đến 2025, Excel">
-  <rect width="1200" height="200" rx="12" fill="#0a1830"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="198.5" rx="12" fill="none" stroke="#2b5384" stroke-width="1.5"/>
-  <style>.t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.b{fill:#0f2347;stroke:#2dd4bf;stroke-width:1.5}.l{font-size:18px;fill:#e6f1ff;font-weight:700}.s{font-size:13px;fill:#9cc2ff}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Sơ đồ mạch: lõi QZ MEP nối AutoCAD, C# plugin, Python core, catalogue, Excel và máy chủ cập nhật">
+  <defs>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#162040"/></pattern>
+  </defs>
+  <style>.t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.n{fill:#0a1030;stroke:#22f0ff;stroke-width:2}.m{fill:#0a1030;stroke:#ff2bd6;stroke-width:2}.l{font-size:15px;font-weight:700;fill:#e6f1ff}.s{font-size:11px;fill:#7d8bb0}.h{font-size:11px;letter-spacing:3px;font-weight:700}</style>
+  <rect width="1200" height="420" rx="14" fill="#030712"/><rect width="1200" height="420" rx="14" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="14" fill="none" stroke="#1b2a55" stroke-width="2"/>
+  <!-- dây -->
+  <g fill="none" stroke-width="2" filter="url(#g)">
+    <path d="M250 110H400V190H520" stroke="#22f0ff"/><path d="M250 210H520" stroke="#22f0ff"/><path d="M250 310H400V230H520" stroke="#22f0ff"/>
+    <path d="M680 190H800V110H950" stroke="#d7ff37"/><path d="M680 210H950" stroke="#d7ff37"/><path d="M680 230H800V310H950" stroke="#d7ff37"/>
+  </g>
+  <g fill="#ff2bd6"><circle r="4"><animateMotion dur="3s" repeatCount="indefinite" path="M250 110H400V190H520"/></circle><circle r="4"><animateMotion dur="2.4s" repeatCount="indefinite" path="M250 210H520"/></circle><circle r="4"><animateMotion dur="3.4s" repeatCount="indefinite" path="M250 310H400V230H520"/></circle>
+    <circle r="4" fill="#22f0ff"><animateMotion dur="3s" repeatCount="indefinite" path="M680 190H800V110H950"/></circle><circle r="4" fill="#22f0ff"><animateMotion dur="2.4s" repeatCount="indefinite" path="M680 210H950"/></circle><circle r="4" fill="#22f0ff"><animateMotion dur="3.4s" repeatCount="indefinite" path="M680 230H800V310H950"/></circle></g>
   <g class="t">
-    <path d="M60 100H1140" stroke="#2b5384" stroke-width="2" stroke-dasharray="4 6"/>
-    <rect class="b" x="40" y="60" width="200" height="80" rx="8"/><text class="l" x="140" y="96" text-anchor="middle">AutoCAD</text><text class="s" x="140" y="120" text-anchor="middle">2015 → 2025+</text>
-    <rect class="b" x="270" y="60" width="200" height="80" rx="8"/><text class="l" x="370" y="96" text-anchor="middle">C# plugin</text><text class="s" x="370" y="120" text-anchor="middle">net48 · net8</text>
-    <rect class="b" x="500" y="60" width="200" height="80" rx="8"/><text class="l" x="600" y="96" text-anchor="middle">Python core</text><text class="s" x="600" y="120" text-anchor="middle">tính tuyến · BOQ</text>
-    <rect class="b" x="730" y="60" width="200" height="80" rx="8"/><text class="l" x="830" y="96" text-anchor="middle">Catalogue</text><text class="s" x="830" y="120" text-anchor="middle">Tiền Phong · PPR…</text>
-    <rect class="b" x="960" y="60" width="200" height="80" rx="8"/><text class="l" x="1060" y="96" text-anchor="middle">Excel</text><text class="s" x="1060" y="120" text-anchor="middle">bảng khối lượng</text>
-    <circle r="5" fill="#ffb000"><animateMotion dur="6s" repeatCount="indefinite" path="M60 100H1140"/></circle>
+    <text x="50" y="52" class="h" fill="#22f0ff">INPUT</text><text x="950" y="52" class="h" fill="#d7ff37">OUTPUT</text><text x="520" y="52" class="h" fill="#ff2bd6">CORE</text>
+    <rect class="n" x="50" y="80" width="200" height="60" rx="8"/><text class="l" x="150" y="108" text-anchor="middle">AutoCAD</text><text class="s" x="150" y="126" text-anchor="middle">2015 → 2025+ · bản vẽ</text>
+    <rect class="n" x="50" y="180" width="200" height="60" rx="8"/><text class="l" x="150" y="208" text-anchor="middle">C# plugin</text><text class="s" x="150" y="226" text-anchor="middle">net48 · net8 · lệnh MEP*</text>
+    <rect class="n" x="50" y="280" width="200" height="60" rx="8"/><text class="l" x="150" y="308" text-anchor="middle">Catalogue</text><text class="s" x="150" y="326" text-anchor="middle">Tiền Phong · PPR · …</text>
+    <rect class="m" x="520" y="150" width="160" height="120" rx="12" filter="url(#g)"/>
+    <text x="600" y="200" text-anchor="middle" font-size="26" font-weight="700" fill="#22f0ff">QZ</text><text x="600" y="228" text-anchor="middle" font-size="15" font-weight="700" fill="#ff2bd6">PYTHON CORE</text><text x="600" y="248" text-anchor="middle" class="s">tuyến · phụ kiện · BOQ</text>
+    <rect class="n" x="950" y="80" width="200" height="60" rx="8" style="stroke:#d7ff37"/><text class="l" x="1050" y="108" text-anchor="middle">Bản vẽ AutoCAD</text><text class="s" x="1050" y="126" text-anchor="middle">ống · phụ kiện · ghi chú</text>
+    <rect class="n" x="950" y="180" width="200" height="60" rx="8" style="stroke:#d7ff37"/><text class="l" x="1050" y="208" text-anchor="middle">Excel</text><text class="s" x="1050" y="226" text-anchor="middle">bảng khối lượng</text>
+    <rect class="n" x="950" y="280" width="200" height="60" rx="8" style="stroke:#d7ff37"/><text class="l" x="1050" y="308" text-anchor="middle">Cập nhật</text><text class="s" x="1050" y="326" text-anchor="middle">MEPCAPNHAT · sha256</text>
+    <text x="50" y="392" class="s">TOOLS &amp; DEPLOY · Git · Inno Setup · Nuitka (biên dịch lõi)</text>
   </g>
 </svg>
