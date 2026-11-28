@@ -1,0 +1,51 @@
+name: Profile assets
+
+on:
+  schedule:
+    - cron: "17 0 * * *"   # mỗi ngày: số liệu công khai → vẽ lại hình
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "data/meta.json"
+      - "assets/src/**"
+      - ".github/workflows/profile-assets.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch public stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: node scripts/fetch-stats.mjs
+
+      - name: Render SVG assets
+        run: node scripts/render.mjs
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stats.json assets/*.svg
+          if git diff --cached --quiet; then
+            echo "Không có thay đổi"
+          else
+            git commit -m "chore(assets): cập nhật số liệu hằng ngày"
+            git push
+          fi

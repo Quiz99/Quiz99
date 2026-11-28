@@ -44,6 +44,12 @@
 
 <img width="100%" src="assets/divider.svg" alt="" />
 
+## `> live_stats`
+
+<div align="center">
+<img width="100%" src="assets/stats.svg" alt="Số liệu tự cập nhật: bản mới nhất, ngày phát hành, repo công khai, người theo dõi, sao, đóng góp 12 tháng" />
+</div>
+
 ## `> latest`
 
 | Bản | Nội dung chính |

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="QZ MEP — SYSTEM ONLINE — AutoCAD plugin cho thiết kế cơ điện">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030712"/><stop offset="0.6" stop-color="#14052e"/><stop offset="1" stop-color="#3a0b4d"/></linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe14d"/><stop offset="0.5" stop-color="#ff7a3d"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22f0ff"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22f0ff"/><stop offset="1" stop-color="#d7ff37"/></linearGradient>
+    <clipPath id="sunclip"><rect x="860" y="60" width="260" height="130"/></clipPath>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <!-- sao -->
+  <g fill="#fff" opacity="0.7"><circle cx="90" cy="40" r="1.2"/><circle cx="260" cy="70" r="1"/><circle cx="480" cy="30" r="1.3"/><circle cx="690" cy="60" r="1"/><circle cx="780" cy="28" r="1.2"/><circle cx="1150" cy="48" r="1.2"/><circle cx="1010" cy="34" r="1"/>
+    <animate attributeName="opacity" values="0.7;0.25;0.7" dur="3s" repeatCount="indefinite"/></g>
+  <!-- mặt trời -->
+  <g clip-path="url(#sunclip)"><circle cx="990" cy="190" r="110" fill="url(#sun)"/>
+    <g fill="#14052e"><rect x="860" y="150" width="260" height="4"/><rect x="860" y="164" width="260" height="6"/><rect x="860" y="178" width="260" height="8"/></g></g>
+  <!-- sàn lưới -->
+  <rect y="190" width="1200" height="150" fill="#14052e"/>
+  <g stroke="#ff2bd6" stroke-width="1" opacity="0.65" fill="none">
+    <path d="M0 190H1200"/><path d="M0 204H1200"/><path d="M0 222H1200"/><path d="M0 246H1200"/><path d="M0 278H1200"/>
+    <path d="M600 190L-300 340"/><path d="M600 190L0 340"/><path d="M600 190L300 340"/><path d="M600 190L600 340"/><path d="M600 190L900 340"/><path d="M600 190L1200 340"/><path d="M600 190L1500 340"/>
+  </g>
+  <!-- khung góc -->
+  <g stroke="#22f0ff" stroke-width="2.5" fill="none"><path d="M20 50V20H50"/><path d="M1150 20H1180V50"/><path d="M20 290V320H50"/><path d="M1150 320H1180V290"/></g>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="60" y="52" font-size="12" fill="#22f0ff" letter-spacing="3">● ONLINE &#160;·&#160; BUILD {{VERSION}} &#160;·&#160; AUTOCAD 2015 → 2025+</text>
+    <text x="56" y="140" font-size="84" font-weight="700" fill="url(#ttl)" filter="url(#glow)" letter-spacing="2">QZ MEP</text>
+    <text x="60" y="180" font-size="26" font-weight="700" fill="#22f0ff" letter-spacing="3">// SYSTEM ONLINE</text>
+    <rect x="352" y="160" width="14" height="24" fill="#ff2bd6"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+    <text x="60" y="214" font-size="15" fill="#e6f1ff" letter-spacing="2">AUTOCAD PLUGIN · CƠ ĐIỆN (MEP) · THEO TCVN</text>
+    <text x="60" y="242" font-size="13" fill="#d7ff37" letter-spacing="2">VẼ TUYẾN ỐNG · ĐI DÂY · BÓC KHỐI LƯỢNG NGAY TRONG BẢN VẼ</text>
+    <!-- thanh khởi động -->
+    <text x="60" y="306" font-size="11" fill="#9aa8c7" letter-spacing="2">BOOT SEQUENCE</text>
+    <rect x="170" y="297" width="300" height="8" rx="4" fill="#0b1224" stroke="#22304f"/>
+    <rect x="170" y="297" width="0" height="8" rx="4" fill="url(#bar)"><animate attributeName="width" from="0" to="300" dur="3.5s" fill="freeze"/></rect>
+    <text x="482" y="306" font-size="11" fill="#d7ff37" letter-spacing="2">100% · READY_</text>
+  </g>
+</svg>
